@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Gyro Parallax — Seobin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="scene" class="scene">
+    <img src="assets/Background.png" alt="Background layer" class="layer" data-depth="0.3" id="bg" />
+    <img src="assets/Graffiti.png" alt="Graffiti layer" class="layer" data-depth="0.6" id="graffiti" />
+    <img src="assets/Object-on-front.png" alt="Front object layer" class="layer" data-depth="1" id="front" />
+  </main>
+
+  <div id="orient" class="orient hidden">Rotate to landscape ↻</div>
+  <div class="ui">
+    <button id="enable">Enable Motion</button><button id="calibrate">Calibrate</button>
+    <div id="hint">Tilt your phone. On iOS, tap the button.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
